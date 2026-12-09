@@ -40,6 +40,9 @@ They offer many courses on different levels. The courses are created by teachers
 * [Ello](http://www.elllo.org/) <br />
 Ello focuses on your English listening skills. You can listen to speakers from all over the world on different topics, such as sports, travel, games, and so on. There is a related text script under the audio player. You can also listen to some nice English songs or watch some videos.
 
+* [English Rove – Reported Speech Practice (B1)](https://englishrove.com/grammar/reported-speech-exercises/) <br />
+Free, no-registration CEFR A1–B2 interactive English exercises with answer explanations (48 reported speech tasks covering statements, questions, requests, and commands; also available in [Portuguese](https://englishrove.com/pt-br/grammar/present-simple-exercises/) 🇧🇷→🇬🇧).
+
 * [EnglishCentral](https://www.englishcentral.com/blog/pt/) 🇧🇷→🇬🇧 <br />
 EnglishCentral is a blog offering videos of personalized English lessons based on student needs and levels. The blog also offers listening and speaking exercises, as well as grammar and vocabulary tips.
 
