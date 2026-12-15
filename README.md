@@ -76,6 +76,9 @@ Go Natural English is a blog offering tips and resources to help students learn 
 * [Grammar Girl](http://www.quickanddirtytips.com/grammar-girl) <br />
 Grammar Girl provides short, friendly tips to improve your writing. Covering the grammar rules and word choice guidelines that can confound even the best writers,
 
+* [Kamo](https://kamo.school/en/) <br />
+Mobile app (iOS and Android) with an A1–C1 English course whose grammar notes are written in Ukrainian, Polish, Czech or Slovak, for learners who prefer explanations in their own language. Lessons mix illustrated vocabulary with audio, spaced repetition and short story scenes. The core course is free; AI conversation practice is in the optional Pro plan.
+
 * [Lang-8](http://lang-8.com/) <br />
 Lang-8 focuses on writing in a foreign language. If you write in the language that you are learning, then native speakers will correct your writing, and you can also help others learn your native language by correcting their writing.
 
