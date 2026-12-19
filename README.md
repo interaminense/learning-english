@@ -158,6 +158,9 @@ Learning with Duolingo is fun and addictive. Earn points for correct answers, ra
 * [English Grammar App](https://english-grammar.app/) <br />
 A free interactive platform to practice English grammar (A1–C1) with instant feedback and detailed explanations. Currently in beta.
 
+* [Free Typing Test](https://free-typing-test.web-free.site/) <br />
+Measure typing speed (WPM) and accuracy in English, French or Swahili with timed, word-count or story modes, and download a free PNG certificate. No sign-up.
+
 * [Gliglish](https://gliglish.com/) <br />
 Learn languages by speaking with AI 
 
