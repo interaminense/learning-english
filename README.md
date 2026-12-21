@@ -167,6 +167,9 @@ Learn languages by speaking with AI
 * [Kahoot](https://kahoot.com) <br />
 Create a fun learning game in minutes – we call these **kahoots**. You can make a series of multiple-choice questions or try our new game
 
+* [lingoXpress](https://www.lingoxpress.com/) <br />
+Free English vocabulary games, from crosswords and hangman to arcade games like Pac-Lingo, with instructions in Portuguese, Spanish, Turkish, Chinese and other languages. Most need no account.
+
 * [Lingualeo](https://lingualeo.com/) <br />
 Lingualeo is a funny way to learn English online.
 
