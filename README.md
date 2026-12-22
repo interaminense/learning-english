@@ -100,6 +100,9 @@ They also have an app. Find a tandem partner. It is way more fun, you can learn 
 * [WinkLingo](https://winklingo.com/en) <br />
 Search over 200M spoken lines from real movies and YouTube videos by phrase, idiom, or semantic meaning across dozens of native languages, with dual subtitles, usage breakdowns, and instant clip playback.
 
+* [WordFlippin](https://www.wordflippin.ai/words) <br />
+Learn new English words with meanings, example sentences, memory tricks and spaced-repetition review. Free word lists for exams such as TOEFL, IELTS, GRE, SAT and IPMAT are also available.
+
 ## Chrome Extensions
 
 * [Grammarly](https://www.grammarly.com/) <br />
