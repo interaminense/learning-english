@@ -136,6 +136,9 @@ Free course
 
 ## E-Books
 
+* [bibooks](https://bibooks.org/languages/english) <br />
+Bilingual audiobooks for learners of English: each sentence is paired with its translation, both are narrated, and the text follows along with the audio. Free to start; paid plans for making your own audiobooks.
+
 * [Como aprender Inglês o guia definitivo](http://www.mairovergara.com/adw-ebook-single-search/?utm_source=adwords&utm_campaign=adw-ebook&utm_medium=search&utm_term=%22como%20aprender%20ingles%20o%20guia%20definitivo%22&gclid=EAIaIQobChMIufmbrPqh1QIVAwaRCh1YTA-YEAAYASAAEgJDhvD_BwE#hero) 🇧🇷→🇬🇧
 
 * [EasyBookTranslation](https://easybooktranslation.com) <br />
