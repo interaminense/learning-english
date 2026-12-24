@@ -99,6 +99,7 @@ They also have an app. Find a tandem partner. It is way more fun, you can learn 
 
 * [WinkLingo](https://winklingo.com/en) <br />
 Search over 200M spoken lines from real movies and YouTube videos by phrase, idiom, or semantic meaning across dozens of native languages, with dual subtitles, usage breakdowns, and instant clip playback.
+* [Word Atlas](https://0xlei.tech/words/) - Free, zero-signup illustrated English vocabulary explorer (7,298 academic/IELTS words with bespoke visual-memory scenes, open-source CC BY 4.0 dataset on [GitHub](https://github.com/designfuchen/word-atlas)).
 
 ## Chrome Extensions
 
