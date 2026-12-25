@@ -182,6 +182,9 @@ Improve your spelling and typing speed, you can even race against yourself and o
 * [Ludyrics](https://ludyrics.com/en) <br />
 Ludyrics is a lyrics-based game platform that offers lyric dictation and word-guessing games alongside song videos.
 
+* [TrioNine](https://trionine.day/) <br />
+Free daily English word-association puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and six interactive tutorials. No account or download. Free with ads.
+
 ## Podcasts
 
 * [Bloomberg Technology](https://www.bloomberg.com/podcasts/series/bloomberg-technology) <br />
