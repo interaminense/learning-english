@@ -91,6 +91,9 @@ Linglass is a browser extension and mobile app for learning English from YouTube
 * [Perfect English Grammar](http://www.perfect-english-grammar.com/) <br />
 Perfect English Grammar is one of the most reliable grammar websites. It contains notes and plenty of exercises related to them.
 
+* [ShadowSub](https://shadowsub.com/shadowing/english) <br />
+Paste a YouTube video or podcast and practise it phrase by phrase: say each phrase back, or type what you hear and see every word checked. Dual subtitles and Anki export. Free in the browser, no sign-up; an optional paid plan opens long videos whole.
+
 * [Speak24](http://speaking24.com/) <br />
 An Instant Message repository with English learners from different countries. The idea is to find people to practice conversation.
 
