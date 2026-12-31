@@ -112,6 +112,9 @@ Free, zero-signup illustrated English vocabulary explorer (7,298 academic/IELTS 
 * [WordFlippin](https://www.wordflippin.ai/words) <br />
 Learn new English words with meanings, example sentences, memory tricks and spaced-repetition review. Free word lists for exams such as TOEFL, IELTS, GRE, SAT and IPMAT are also available.
 
+* [XO English](https://www.xoenglish.com/tools/movie-quote-finder/) <br />
+Free, zero-signup audiovisual English corpus indexing 4,941,945 timestamped lines across 29 TV series, 518 films, 6,523 TED talks, and 1,197 classic books. Search any phrase or idiom to compare spoken vs. written register ratios and watch continuous <=30s dialogue clips with no 5-clip paywall.
+
 ## Chrome Extensions
 
 * [Grammarly](https://www.grammarly.com/) <br />
